@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: ytmusic-downloader
+Version: 0.1.0
+Requires-Dist: ytmusicapi
+Requires-Dist: yt-dlp
+Requires-Dist: mutagen
+Requires-Dist: ffmpeg-python
+Requires-Dist: tqdm

@@ -1,0 +1,18 @@
+# Downloaded Music Folder
+/music/
+
+# Python Virtual Environment
+/venv/
+/env/
+.venv
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Authentication files (IMPORTANT)
+browser.json
+
+# VS Code settings
+.vscode/

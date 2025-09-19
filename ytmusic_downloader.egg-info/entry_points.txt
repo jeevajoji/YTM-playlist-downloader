@@ -1,0 +1,2 @@
+[console_scripts]
+ytmusic-download = ytmusic_downloader.cli:main

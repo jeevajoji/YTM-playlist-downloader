@@ -1,0 +1,6 @@
+ytmusicapi
+yt-dlp
+mutagen
+ffmpeg-python
+tqdm
+requests

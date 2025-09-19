@@ -1,0 +1,12 @@
+setup.py
+ytmusic_downloader/__init__.py
+ytmusic_downloader/cli.py
+ytmusic_downloader/downloader.py
+ytmusic_downloader/metadata.py
+ytmusic_downloader/utils.py
+ytmusic_downloader.egg-info/PKG-INFO
+ytmusic_downloader.egg-info/SOURCES.txt
+ytmusic_downloader.egg-info/dependency_links.txt
+ytmusic_downloader.egg-info/entry_points.txt
+ytmusic_downloader.egg-info/requires.txt
+ytmusic_downloader.egg-info/top_level.txt
